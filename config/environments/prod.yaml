@@ -1,0 +1,5 @@
+samples: 1200
+noise: 15.0
+random_seed: 42
+test_size: 0.2
+alpha: 0.8
