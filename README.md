@@ -22,8 +22,8 @@ docker build -t house-price-api .
 docker run --rm -p 8000:8000 house-price-api
 ```
 
-Choose settings with `APP_ENV=dev|sit|uat|prod`; environment YAML files contain no secrets. This repository uses generated synthetic data for illustration. Model outputs are not appraisals, financial guidance, or real property valuations.
+Choose settings with `APP_ENV=dev|sit|uat|prod`; environment YAML files contain no secrets. GitHub Actions runs tests on pushes and pull requests and on alternate days through 10 Dec 2027; scheduled runs validate code only and do not generate commits or PRs.
 
 ## Disclosure
 
-This demo is AI-assisted and intended for educational portfolio use. Replace the synthetic generator only with properly licensed, documented data and evaluate for local market bias before any real-world use.
+This demo is AI-assisted and intended for educational portfolio use. Replace the synthetic generator only with properly licensed, documented data and evaluate for local market bias before any real-world use. Outputs are not appraisals, financial guidance, or real property valuations.
